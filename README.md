@@ -12,6 +12,8 @@ diri --plugin add cristicretu/diri-skin-op-xy
 
 allow it in settings > plugins, then pick it in settings > appearance > skin.
 
+the round keys, square corners everywhere, gray logos and light type need a diri with [this change](https://github.com/cristicretu/diri/pull/1758). older versions show the same colors with flat buttons, a round message box and a solid red send button.
+
 ## colors
 
 | part | color |
@@ -22,10 +24,14 @@ allow it in settings > plugins, then pick it in settings > appearance > skin.
 | step key 3, selected row | `#5A5F66` |
 | screen, light cell | `#CDCDCD` |
 | record key | `#FC2D11` |
+| keycap | `#2D2F31` |
+| key cell | `#292B2D` |
+| lit edge of a key | `#7D7E82` |
+| gap between keys | `#040607` |
 
-chassis, step and record colors are sampled from teenage engineering's product photos. screen colors come from their screen drawings.
+chassis, key, step and record colors are sampled from teenage engineering's product photos. screen colors come from their screen drawings.
 
-red marks the main action and anything waiting on you.
+red marks send, anything waiting on you, errors and delete.
 
 ## license
 

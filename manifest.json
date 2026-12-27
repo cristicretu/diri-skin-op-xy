@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "op-xy",
   "name": "TE OP-XY",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Teenage Engineering OP-XY (2024): black anodized chassis, black screen, sixteen grays and one red.",
   "author": "Cristi Cretu",
   "icon": "grid-01",
