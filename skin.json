@@ -4,7 +4,7 @@
   "dark": true,
   "owns_palette": true,
   "opaque_window": true,
-  "flush_sheet": false,
+  "flush_sheet": true,
   "always_scrollbars": false,
   "etched_chrome_text": false,
   "pulse_primary_btn": false,
@@ -23,7 +23,7 @@
     "traffic": "native_os"
   },
   "radii": {
-    "sheet": 2,
+    "sheet": 0,
     "dialog": 2,
     "menu": 2,
     "popover": 2,

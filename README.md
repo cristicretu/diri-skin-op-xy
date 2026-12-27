@@ -12,7 +12,7 @@ diri --plugin add cristicretu/diri-skin-op-xy
 
 allow it in settings > plugins, then pick it in settings > appearance > skin.
 
-the round keys, square corners everywhere, gray logos and light type need a diri with [this change](https://github.com/cristicretu/diri/pull/1758). older versions show the same colors with flat buttons, a round message box and a solid red send button.
+the round keys, the gray bar on top and deck under the message box, square corners everywhere, gray logos and light type need a diri with [this change](https://github.com/cristicretu/diri/pull/1758). older versions show the same colors with flat buttons, a round message box on the black screen and a solid red send button.
 
 ## colors
 
